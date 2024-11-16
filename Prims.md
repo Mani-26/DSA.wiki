@@ -1,1 +1,0 @@
-[Prims Code](https://github.com/Mani-26/DSA/blob/main/Prims.java)
